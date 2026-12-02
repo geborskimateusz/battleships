@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+.kotlin/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+out/
+.vscode/
+
+# Local
+local.properties
+.DS_Store
+
+# Personal Claude Code notes
+CLAUDE.local.md

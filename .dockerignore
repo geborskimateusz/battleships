@@ -1,0 +1,8 @@
+.git
+.gradle
+.kotlin
+.idea
+build
+*.log
+*.md
+claude
